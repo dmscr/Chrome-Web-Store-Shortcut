@@ -20,3 +20,8 @@ A minimal, lightweight Chrome Extension that adds a single-click shortcut to the
 
 ### 2. Find the .zip file in your Downloads:
 <img width="434" height="194" alt="image" src="https://github.com/user-attachments/assets/afc26a40-e52a-44ae-93e3-d9df16b55ffd" />
+
+### 3. Extract the .zip file
+<img width="500" height="438" alt="Screenshot 2026-12-13 7 48 35 PM" src="https://github.com/user-attachments/assets/e164fadc-3a28-4795-8de7-faa8fee0a455" />
+
+<img width="448" height="224" alt="image" src="https://github.com/user-attachments/assets/9223a933-cace-4200-a974-c922e25e630e" />
