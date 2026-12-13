@@ -34,3 +34,5 @@ A minimal, lightweight Chrome Extension that adds a single-click shortcut to the
 
 ### 5. Select Chrome-Web-Store-Shortcut-only-release
 <img width="424" height="170" alt="image" src="https://github.com/user-attachments/assets/81d2e420-c3f9-428a-9006-3e7149303353" />
+
+### 6. Finish
