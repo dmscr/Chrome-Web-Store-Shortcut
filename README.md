@@ -1,0 +1,18 @@
+# Chrome Web Store Shortcut 🛒⚡
+
+A minimal, lightweight Chrome Extension that adds a single-click shortcut to the [Chrome Web Store](https://chromewebstore.google.com/) directly from your toolbar. No bloat, no permissions—just instant access.
+
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Size](https://img.shields.io/badge/Size-Tiny-lightgrey)
+
+## ✨ Features
+
+- **One-Click Access**: Instantly opens the Chrome Web Store in a new tab.
+- **Zero Permissions**: Does not request any sensitive browser data or host permissions.
+- **Manifest V3 Compliant**: Built using the latest and most secure Chrome extension standards.
+- **Lightweight**: Minimal codebase (`background.js` + `manifest.json`).
+
+## 📦 Installation
+
+### 1. Install the release
