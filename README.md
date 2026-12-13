@@ -24,4 +24,9 @@ A minimal, lightweight Chrome Extension that adds a single-click shortcut to the
 ### 3. Extract the .zip file
 <img width="500" height="438" alt="Screenshot 2026-12-13 7 48 35 PM" src="https://github.com/user-attachments/assets/e164fadc-3a28-4795-8de7-faa8fee0a455" />
 
+<br>
 <img width="448" height="224" alt="image" src="https://github.com/user-attachments/assets/9223a933-cace-4200-a974-c922e25e630e" />
+
+
+### 4. Open chrome://extensions/ and press Load unpacked:
+<img width="221" height="127" alt="image" src="https://github.com/user-attachments/assets/01845446-e3e9-459f-bbf2-7bd4167dde33" />
