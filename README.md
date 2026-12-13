@@ -15,4 +15,6 @@ A minimal, lightweight Chrome Extension that adds a single-click shortcut to the
 
 ## 📦 Installation
 
-### 1. Install the release
+### 1. Install the release:
+<img width="1199" height="436" alt="image" src="https://github.com/user-attachments/assets/0defc847-11fd-4242-8ec8-bb18d6275f36" />
+
