@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Chrome Web Store Shortcut",
+  "version": "1.0",
+  "description": "Quickly open the Chrome Web Store from the toolbar.",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_title": "Open Chrome Web Store",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": []
+}
